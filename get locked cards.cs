@@ -8,8 +8,8 @@ class Program
         SessionManager manager = new SessionManager();
 
         manager.Connect(
-            "http://docsvsion/DocsVision/StorageServer/StorageServerService.asmx",
-            "DocsVision");
+            "http://docsvi.dc.bib.lv/DocsVision/StorageServer/StorageServerService.asmx",
+            "DocsVision@BIB");
 
         UserSession session = manager.CreateSession();
 
@@ -17,7 +17,7 @@ class Program
 
         var lockManager = session.LockManager;
 
-        var locked = lockManager.LockedResources;
+        var locked = lockManager.LockedResources[false];
 
         if (locked == null || locked.Count == 0)
         {
