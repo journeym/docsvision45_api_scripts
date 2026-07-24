@@ -9,7 +9,7 @@ class Program
 
         manager.Connect(
             "http://docsvi.dc.bib.lv/DocsVision/StorageServer/StorageServerService.asmx",
-            "DocsVision@BIB");
+            "DocsVision");
 
         UserSession session = manager.CreateSession();
 
